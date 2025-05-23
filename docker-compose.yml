@@ -1,0 +1,28 @@
+services:
+  db-finance:
+    image: mysql:latest
+    ports:
+      - "3307:3306"
+    environment:
+      MYSQL_DATABASE: ${DATABASE_NAME}
+      MYSQL_USER: ${DATABASE_USER}
+      MYSQL_PASSWORD: ${PASSWORD_MYSQL}
+      MYSQL_ROOT_PASSWORD: ${PASSWORD_MYSQL}
+    volumes:
+      - db_data:/var/lib/mysql
+      
+  redis-finance:
+    image: redis:latest
+    container_name: redis-finance
+    env_file:
+      - .env
+    ports:
+      - "6380:6379"
+    command: ["redis-server", "--requirepass", "${PASSWORD_REDIS}"]
+    volumes:
+      - redis_data:/data
+    restart: always
+
+volumes:
+  db_data:
+  redis_data:
