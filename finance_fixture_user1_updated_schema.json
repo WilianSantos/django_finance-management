@@ -1,0 +1,1256 @@
+[
+  {
+    "model": "category.Category",
+    "pk": 1,
+    "fields": {
+      "name": "Salary",
+      "type": "income",
+      "user": 1
+    }
+  },
+  {
+    "model": "category.Category",
+    "pk": 2,
+    "fields": {
+      "name": "Groceries",
+      "type": "expense",
+      "user": 1
+    }
+  },
+  {
+    "model": "category.Category",
+    "pk": 3,
+    "fields": {
+      "name": "Utilities",
+      "type": "expense",
+      "user": 1
+    }
+  },
+  {
+    "model": "category.Category",
+    "pk": 4,
+    "fields": {
+      "name": "Investments",
+      "type": "income",
+      "user": 1
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 1,
+    "fields": {
+      "user": 1,
+      "type": "income",
+      "amount": 4327,
+      "description": "Salary May",
+      "date": "2025-05-23",
+      "category": 1,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 2,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 764.43,
+      "description": "Expense May",
+      "date": "2025-05-23",
+      "category": 2,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 3,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 645.37,
+      "description": "Expense May",
+      "date": "2025-05-23",
+      "category": 3,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 4,
+    "fields": {
+      "user": 1,
+      "type": "income",
+      "amount": 4314,
+      "description": "Salary April",
+      "date": "2025-04-23",
+      "category": 1,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 5,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 719.85,
+      "description": "Expense April",
+      "date": "2025-04-23",
+      "category": 2,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 6,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 587.78,
+      "description": "Expense April",
+      "date": "2025-04-23",
+      "category": 3,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 7,
+    "fields": {
+      "user": 1,
+      "type": "income",
+      "amount": 4242,
+      "description": "Salary March",
+      "date": "2025-03-24",
+      "category": 1,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 8,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 690.48,
+      "description": "Expense March",
+      "date": "2025-03-24",
+      "category": 2,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 9,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 478.2,
+      "description": "Expense March",
+      "date": "2025-03-24",
+      "category": 3,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 10,
+    "fields": {
+      "user": 1,
+      "type": "income",
+      "amount": 4366,
+      "description": "Salary February",
+      "date": "2025-02-22",
+      "category": 1,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 11,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 150.9,
+      "description": "Expense February",
+      "date": "2025-02-22",
+      "category": 2,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 12,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 376.18,
+      "description": "Expense February",
+      "date": "2025-02-22",
+      "category": 3,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 13,
+    "fields": {
+      "user": 1,
+      "type": "income",
+      "amount": 4092,
+      "description": "Salary January",
+      "date": "2025-01-23",
+      "category": 1,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 14,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 791.45,
+      "description": "Expense January",
+      "date": "2025-01-23",
+      "category": 2,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 15,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 168.27,
+      "description": "Expense January",
+      "date": "2025-01-23",
+      "category": 3,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 16,
+    "fields": {
+      "user": 1,
+      "type": "income",
+      "amount": 4069,
+      "description": "Salary December",
+      "date": "2024-12-24",
+      "category": 1,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 17,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 685.58,
+      "description": "Expense December",
+      "date": "2024-12-24",
+      "category": 2,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 18,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 760.92,
+      "description": "Expense December",
+      "date": "2024-12-24",
+      "category": 3,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "debt.Debt",
+    "pk": 1,
+    "fields": {
+      "user": 1,
+      "description": "Loan 1",
+      "total_amount": 1200,
+      "installment_count": 6,
+      "interest": 2.5,
+      "start_date": "2025-05-26",
+      "end_date": "2025-05-26",
+      "paid_off": false
+    }
+  },
+  {
+    "model": "debt.Debt",
+    "pk": 2,
+    "fields": {
+      "user": 1,
+      "description": "Loan 2",
+      "total_amount": 1200,
+      "installment_count": 6,
+      "interest": 2.5,
+      "start_date": "2025-05-26",
+      "end_date": "2025-05-26",
+      "paid_off": false
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 1,
+    "fields": {
+      "debt": 1,
+      "installment_number": 1,
+      "installment_amount": 200.0,
+      "due_date": "2025-05-26",
+      "paid": true
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 2,
+    "fields": {
+      "debt": 1,
+      "installment_number": 2,
+      "installment_amount": 200.0,
+      "due_date": "2025-05-26",
+      "paid": true
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 3,
+    "fields": {
+      "debt": 1,
+      "installment_number": 3,
+      "installment_amount": 200.0,
+      "due_date": "2025-05-26",
+      "paid": true
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 4,
+    "fields": {
+      "debt": 1,
+      "installment_number": 4,
+      "installment_amount": 200.0,
+      "due_date": "2025-05-26",
+      "paid": false
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 5,
+    "fields": {
+      "debt": 1,
+      "installment_number": 5,
+      "installment_amount": 200.0,
+      "due_date": "2025-05-26",
+      "paid": false
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 6,
+    "fields": {
+      "debt": 1,
+      "installment_number": 6,
+      "installment_amount": 200.0,
+      "due_date": "2025-05-26",
+      "paid": false
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 7,
+    "fields": {
+      "debt": 2,
+      "installment_number": 1,
+      "installment_amount": 200.0,
+      "due_date": "2025-05-26",
+      "paid": true
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 8,
+    "fields": {
+      "debt": 2,
+      "installment_number": 2,
+      "installment_amount": 200.0,
+      "due_date": "2025-05-26",
+      "paid": true
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 9,
+    "fields": {
+      "debt": 2,
+      "installment_number": 3,
+      "installment_amount": 200.0,
+      "due_date": "2025-05-26",
+      "paid": true
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 10,
+    "fields": {
+      "debt": 2,
+      "installment_number": 4,
+      "installment_amount": 200.0,
+      "due_date": "2025-05-26",
+      "paid": false
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 11,
+    "fields": {
+      "debt": 2,
+      "installment_number": 5,
+      "installment_amount": 200.0,
+      "due_date": "2025-05-26",
+      "paid": false
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 12,
+    "fields": {
+      "debt": 2,
+      "installment_number": 6,
+      "installment_amount": 200.0,
+      "due_date": "2025-05-26",
+      "paid": false
+    }
+  },
+  {
+    "model": "user.UserFinanceSummary",
+    "pk": 1,
+    "fields": {
+      "user": 1,
+      "total_income": 24000,
+      "total_expense": 7000,
+      "current_balance": 17000
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 19,
+    "fields": {
+      "user": 1,
+      "type": "income",
+      "amount": 4281.45,
+      "description": "Salary May",
+      "date": "2025-05-23",
+      "category": 1,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 20,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 344.32,
+      "description": "Expense May",
+      "date": "2025-05-23",
+      "category": 2,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 21,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 234.46,
+      "description": "Expense May",
+      "date": "2025-05-23",
+      "category": 3,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 22,
+    "fields": {
+      "user": 1,
+      "type": "income",
+      "amount": 4159.85,
+      "description": "Salary April",
+      "date": "2025-04-23",
+      "category": 1,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 23,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 455.31,
+      "description": "Expense April",
+      "date": "2025-04-23",
+      "category": 2,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 24,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 581.82,
+      "description": "Expense April",
+      "date": "2025-04-23",
+      "category": 3,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 25,
+    "fields": {
+      "user": 1,
+      "type": "income",
+      "amount": 4060.55,
+      "description": "Salary March",
+      "date": "2025-03-24",
+      "category": 1,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 26,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 750.29,
+      "description": "Expense March",
+      "date": "2025-03-24",
+      "category": 2,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 27,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 282.61,
+      "description": "Expense March",
+      "date": "2025-03-24",
+      "category": 3,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 28,
+    "fields": {
+      "user": 1,
+      "type": "income",
+      "amount": 4278.47,
+      "description": "Salary February",
+      "date": "2025-02-22",
+      "category": 1,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 29,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 544.98,
+      "description": "Expense February",
+      "date": "2025-02-22",
+      "category": 2,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 30,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 518.9,
+      "description": "Expense February",
+      "date": "2025-02-22",
+      "category": 3,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 31,
+    "fields": {
+      "user": 1,
+      "type": "income",
+      "amount": 4239.28,
+      "description": "Salary January",
+      "date": "2025-01-23",
+      "category": 1,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 32,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 626.28,
+      "description": "Expense January",
+      "date": "2025-01-23",
+      "category": 2,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 33,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 569.98,
+      "description": "Expense January",
+      "date": "2025-01-23",
+      "category": 3,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 34,
+    "fields": {
+      "user": 1,
+      "type": "income",
+      "amount": 4442.67,
+      "description": "Salary December",
+      "date": "2024-12-24",
+      "category": 1,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 35,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 416.11,
+      "description": "Expense December",
+      "date": "2024-12-24",
+      "category": 2,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 36,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 306.68,
+      "description": "Expense December",
+      "date": "2024-12-24",
+      "category": 3,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 37,
+    "fields": {
+      "user": 1,
+      "type": "income",
+      "amount": 4080.18,
+      "description": "Salary November",
+      "date": "2024-11-24",
+      "category": 1,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 38,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 399.92,
+      "description": "Expense November",
+      "date": "2024-11-24",
+      "category": 2,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 39,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 157.91,
+      "description": "Expense November",
+      "date": "2024-11-24",
+      "category": 3,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 40,
+    "fields": {
+      "user": 1,
+      "type": "income",
+      "amount": 4166.83,
+      "description": "Salary October",
+      "date": "2024-10-25",
+      "category": 1,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 41,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 545.98,
+      "description": "Expense October",
+      "date": "2024-10-25",
+      "category": 2,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 42,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 538.33,
+      "description": "Expense October",
+      "date": "2024-10-25",
+      "category": 3,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 43,
+    "fields": {
+      "user": 1,
+      "type": "income",
+      "amount": 4235.73,
+      "description": "Salary September",
+      "date": "2024-09-25",
+      "category": 1,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 44,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 536.87,
+      "description": "Expense September",
+      "date": "2024-09-25",
+      "category": 2,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 45,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 203.14,
+      "description": "Expense September",
+      "date": "2024-09-25",
+      "category": 3,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 46,
+    "fields": {
+      "user": 1,
+      "type": "income",
+      "amount": 4161.52,
+      "description": "Salary August",
+      "date": "2024-08-26",
+      "category": 1,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 47,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 392.06,
+      "description": "Expense August",
+      "date": "2024-08-26",
+      "category": 2,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 48,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 559.11,
+      "description": "Expense August",
+      "date": "2024-08-26",
+      "category": 3,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 49,
+    "fields": {
+      "user": 1,
+      "type": "income",
+      "amount": 4430.54,
+      "description": "Salary July",
+      "date": "2024-07-27",
+      "category": 1,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 50,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 358.11,
+      "description": "Expense July",
+      "date": "2024-07-27",
+      "category": 2,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 51,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 272.98,
+      "description": "Expense July",
+      "date": "2024-07-27",
+      "category": 3,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 52,
+    "fields": {
+      "user": 1,
+      "type": "income",
+      "amount": 4116.02,
+      "description": "Salary June",
+      "date": "2024-06-27",
+      "category": 1,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 53,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 510.29,
+      "description": "Expense June",
+      "date": "2024-06-27",
+      "category": 2,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "transaction.Transaction",
+    "pk": 54,
+    "fields": {
+      "user": 1,
+      "type": "expense",
+      "amount": 154.83,
+      "description": "Expense June",
+      "date": "2024-06-27",
+      "category": 3,
+      "recurring": true,
+      "notes": ""
+    }
+  },
+  {
+    "model": "debt.Debt",
+    "pk": 3,
+    "fields": {
+      "user": 1,
+      "description": "Empr\u00e9stimo Pessoal 1",
+      "total_amount": 3255.39,
+      "installment_count": 12,
+      "interest": 2.5,
+      "paid_off": false,
+      "start_date": "2026-05-05",
+      "end_date": "2027-05-05"
+    }
+  },
+  {
+    "model": "debt.Debt",
+    "pk": 4,
+    "fields": {
+      "user": 1,
+      "description": "Empr\u00e9stimo Pessoal 2",
+      "total_amount": 3479.18,
+      "installment_count": 12,
+      "interest": 2.5,
+      "paid_off": false,
+      "start_date": "2026-05-05",
+      "end_date": "2027-05-05"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 13,
+    "fields": {
+      "debt": 3,
+      "installment_number": 1,
+      "installment_amount": 271.28,
+      "paid": true,
+      "due_date": "2025-05-05"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 14,
+    "fields": {
+      "debt": 3,
+      "installment_number": 2,
+      "installment_amount": 271.28,
+      "paid": true,
+      "due_date": "2025-06-04"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 15,
+    "fields": {
+      "debt": 3,
+      "installment_number": 3,
+      "installment_amount": 271.28,
+      "paid": true,
+      "due_date": "2025-07-04"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 16,
+    "fields": {
+      "debt": 3,
+      "installment_number": 4,
+      "installment_amount": 271.28,
+      "paid": true,
+      "due_date": "2025-08-03"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 17,
+    "fields": {
+      "debt": 3,
+      "installment_number": 5,
+      "installment_amount": 271.28,
+      "paid": false,
+      "due_date": "2025-09-02"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 18,
+    "fields": {
+      "debt": 3,
+      "installment_number": 6,
+      "installment_amount": 271.28,
+      "paid": false,
+      "due_date": "2025-10-02"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 19,
+    "fields": {
+      "debt": 3,
+      "installment_number": 7,
+      "installment_amount": 271.28,
+      "paid": false,
+      "due_date": "2025-11-01"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 20,
+    "fields": {
+      "debt": 3,
+      "installment_number": 8,
+      "installment_amount": 271.28,
+      "paid": false,
+      "due_date": "2025-12-01"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 21,
+    "fields": {
+      "debt": 3,
+      "installment_number": 9,
+      "installment_amount": 271.28,
+      "paid": false,
+      "due_date": "2025-12-31"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 22,
+    "fields": {
+      "debt": 3,
+      "installment_number": 10,
+      "installment_amount": 271.28,
+      "paid": false,
+      "due_date": "2026-01-30"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 23,
+    "fields": {
+      "debt": 3,
+      "installment_number": 11,
+      "installment_amount": 271.28,
+      "paid": false,
+      "due_date": "2026-03-01"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 24,
+    "fields": {
+      "debt": 3,
+      "installment_number": 12,
+      "installment_amount": 271.28,
+      "paid": false,
+      "due_date": "2026-03-31"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 25,
+    "fields": {
+      "debt": 4,
+      "installment_number": 1,
+      "installment_amount": 289.93,
+      "paid": true,
+      "due_date": "2025-05-05"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 26,
+    "fields": {
+      "debt": 4,
+      "installment_number": 2,
+      "installment_amount": 289.93,
+      "paid": true,
+      "due_date": "2025-06-04"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 27,
+    "fields": {
+      "debt": 4,
+      "installment_number": 3,
+      "installment_amount": 289.93,
+      "paid": true,
+      "due_date": "2025-07-04"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 28,
+    "fields": {
+      "debt": 4,
+      "installment_number": 4,
+      "installment_amount": 289.93,
+      "paid": true,
+      "due_date": "2025-08-03"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 29,
+    "fields": {
+      "debt": 4,
+      "installment_number": 5,
+      "installment_amount": 289.93,
+      "paid": false,
+      "due_date": "2025-09-02"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 30,
+    "fields": {
+      "debt": 4,
+      "installment_number": 6,
+      "installment_amount": 289.93,
+      "paid": false,
+      "due_date": "2025-10-02"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 31,
+    "fields": {
+      "debt": 4,
+      "installment_number": 7,
+      "installment_amount": 289.93,
+      "paid": false,
+      "due_date": "2025-11-01"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 32,
+    "fields": {
+      "debt": 4,
+      "installment_number": 8,
+      "installment_amount": 289.93,
+      "paid": false,
+      "due_date": "2025-12-01"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 33,
+    "fields": {
+      "debt": 4,
+      "installment_number": 9,
+      "installment_amount": 289.93,
+      "paid": false,
+      "due_date": "2025-12-31"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 34,
+    "fields": {
+      "debt": 4,
+      "installment_number": 10,
+      "installment_amount": 289.93,
+      "paid": false,
+      "due_date": "2026-01-30"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 35,
+    "fields": {
+      "debt": 4,
+      "installment_number": 11,
+      "installment_amount": 289.93,
+      "paid": false,
+      "due_date": "2026-03-01"
+    }
+  },
+  {
+    "model": "debt.DebtInstallment",
+    "pk": 36,
+    "fields": {
+      "debt": 4,
+      "installment_number": 12,
+      "installment_amount": 289.93,
+      "paid": false,
+      "due_date": "2026-03-31"
+    }
+  }
+]

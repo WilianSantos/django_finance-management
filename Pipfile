@@ -8,6 +8,13 @@ django = "==5.2.1"
 python-dotenv = "*"
 mysqlclient = "*"
 django-redis = "*"
+djangorestframework = "*"
+markdown = "*"
+django-filter = "*"
+djangorestframework-simplejwt = "*"
+drf-yasg = "*"
+django-cors-headers = "*"
+python-dateutil = "*"
 
 [dev-packages]
 
