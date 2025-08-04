@@ -1,5 +1,5 @@
 from django.contrib.auth.models import User
-from django.core import signing
+from django.conf import settings
 from drf_yasg import openapi
 from drf_yasg.utils import swagger_auto_schema
 from django_filters.rest_framework import DjangoFilterBackend
@@ -41,6 +41,15 @@ class UserFinanceSummaryViewSet(viewsets.ModelViewSet):
     
     filterset_fields = ["user"]
 
+    def get_queryset(self):
+        """
+        Override get_queryset para otimizações de query se necessário
+        """
+        # Só retorna transações do usuário autenticado
+        return UserFinanceSummary.objects.filter(user=self.request.user).select_related(
+            'user'
+        )
+
 
 class CustomTokenObtainPairView(TokenObtainPairView):
     serializer_class = TokenObtainPairSerializer
@@ -57,8 +66,10 @@ class CustomTokenObtainPairView(TokenObtainPairView):
 
         if response.status_code == 200:
             # Criptografar os tokens
-            encrypted_access = signing.dumps(response.data["access"])
-            encrypted_refresh = signing.dumps(response.data["refresh"])
+
+            fernet = settings.FERNET
+            access_encrypted = fernet.encrypt(response.data["access"].encode()).decode()
+            refresh_encrypted = fernet.encrypt(response.data["refresh"].encode()).decode()
 
             # Extrair user_id do token
             access = AccessToken(response.data["access"])
@@ -72,7 +83,7 @@ class CustomTokenObtainPairView(TokenObtainPairView):
             # Define cookie com o token de acesso criptografado
             response.set_cookie(
                 key="access_token",
-                value=encrypted_access,
+                value=access_encrypted,
                 httponly=True,  
                 secure=True,  
                 samesite="None",  
@@ -83,7 +94,7 @@ class CustomTokenObtainPairView(TokenObtainPairView):
             # Define cookie com o refresh token criptografado
             response.set_cookie(
                 key="refresh_token",
-                value=encrypted_refresh,
+                value=refresh_encrypted,
                 httponly=True,  
                 secure=True,  
                 samesite="None",  
@@ -104,15 +115,15 @@ class CustomTokenRefreshView(TokenRefreshView):
             return Response({"detail": "Refresh token não encontrado"}, status=401)
 
         try:
+            fernet = settings.FERNET
             # Descriptografar o refresh token
-            refresh_token = signing.loads(encrypted_refresh_token)
+            refresh_token = fernet.decrypt(encrypted_refresh_token.encode()).decode()
 
             # Validar o refresh token
             valid_refresh = RefreshToken(refresh_token)
             
-            # Gerar novo access token e criptografar
             new_access_token = str(valid_refresh.access_token)
-            encrypted_access = signing.dumps(new_access_token)
+            encrypted_access = fernet.encrypt(new_access_token.encode()).decode()
 
             response = Response({"message": "Token renovado"})
             response.set_cookie(
@@ -126,10 +137,6 @@ class CustomTokenRefreshView(TokenRefreshView):
             )
             return response
 
-        except signing.BadSignature:
-            return Response(
-                {"detail": "Refresh token inválido ou corrompido"}, status=401
-            )
         except Exception as e:
             return Response(
                 {"detail": "Refresh token inválido ou expirado"}, status=401

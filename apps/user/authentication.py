@@ -1,10 +1,11 @@
-from django.core import signing
+from django.conf import settings
 from rest_framework.exceptions import AuthenticationFailed, NotAuthenticated
 from rest_framework_simplejwt.authentication import JWTAuthentication
 
 
 class CustomJWTAuthentication(JWTAuthentication):
     def authenticate(self, request):
+        fernet = settings.FERNET
         encrypted_token = request.COOKIES.get("access_token")
 
         if encrypted_token is None:
@@ -12,7 +13,7 @@ class CustomJWTAuthentication(JWTAuthentication):
 
         try:
             # Descriptografar o token
-            raw_token = signing.loads(encrypted_token)
+            raw_token =  fernet.decrypt(encrypted_token.encode()).decode()
             
             # Validar o token JWT
             validated_token = self.get_validated_token(raw_token)
@@ -20,7 +21,5 @@ class CustomJWTAuthentication(JWTAuthentication):
             # Retornar usuário e token validado
             return self.get_user(validated_token), validated_token
             
-        except signing.BadSignature:
-            raise AuthenticationFailed(detail="Token corrompido")
         except Exception:
             raise AuthenticationFailed(detail="Token inválido ou expirado")

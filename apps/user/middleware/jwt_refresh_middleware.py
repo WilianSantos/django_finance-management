@@ -1,6 +1,7 @@
 from django.core import signing
 from django.http import JsonResponse
 from django.utils.deprecation import MiddlewareMixin
+from django.conf import settings
 from rest_framework_simplejwt.exceptions import InvalidToken
 from rest_framework_simplejwt.tokens import RefreshToken, TokenError
 
@@ -12,15 +13,16 @@ class RefreshTokenMiddleware(MiddlewareMixin):
             encrypted_refresh_token = request.COOKIES.get("refresh_token")
 
             try:
+                fernet = settings.FERNET
                 # Descriptografar o refresh token
-                refresh_token = signing.loads(encrypted_refresh_token)
+                refresh_token = fernet.decrypt(encrypted_refresh_token.encode()).decode()
                 
                 # Criar novo access token
                 refresh = RefreshToken(refresh_token)
                 new_access_token = str(refresh.access_token)
                 
                 # Criptografar o novo access token
-                encrypted_access = signing.dumps(new_access_token)
+                encrypted_access = fernet.encrypt(new_access_token.encode()).decode()
 
                 # Criar nova resposta com token renovado
                 new_response = JsonResponse({"detail": "Token renovado"})

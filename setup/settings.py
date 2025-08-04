@@ -13,9 +13,11 @@ https://docs.djangoproject.com/en/5.2/ref/settings/
 from pathlib import Path
 import os
 from datetime import timedelta
+from urllib.parse import quote_plus
 
 from dotenv import load_dotenv
 from corsheaders.defaults import default_headers, default_methods
+from cryptography.fernet import Fernet
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -27,7 +29,7 @@ load_dotenv()
 # See https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = "django-insecure-jy)^mh3npf1d4du*l7aumjams1^gwrn37l#l$*xaf@)f!xfu9n"
+SECRET_KEY = str(os.getenv("SECRET_KEY_DJANGO"))
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = os.getenv("DEBUG")
@@ -103,19 +105,30 @@ DATABASES = {
     }
 }
 
+raw_password = os.getenv("PASSWORD_REDIS", "")
+raw_url = os.getenv("REDIS_URL")
+encoded_url = raw_url
+encoded_password = quote_plus(raw_password)
+
 CACHES = {
     "default": {
         "BACKEND": "django_redis.cache.RedisCache",
-        "LOCATION": os.getenv("REDIS_URL"),
+        "LOCATION": f'redis://:{encoded_password}@localhost:6380',
         "OPTIONS": {
             "CLIENT_CLASS": "django_redis.client.DefaultClient",
-            "PASSWORD": os.getenv("PASSWORD_REDIS"),
+            "PASSWORD": encoded_password,
         },
     }
 }
 
 SESSION_ENGINE = "django.contrib.sessions.backends.cache"
 SESSION_CACHE_ALIAS = "default"
+
+
+
+CELERY_BROKER_URL = f'redis://:{encoded_password}@localhost:6380'
+CELERY_ACCEPT_CONTENT = ['json']
+CELERY_TASK_SERIALIZER = 'json'
 
 
 # Password validation
@@ -170,6 +183,7 @@ REST_FRAMEWORK = {
         "anon": "1/min",  
         "user": "1000/day",  
     },
+    "DEFAULT_FILTER_BACKENDS": ["django_filters.rest_framework.DjangoFilterBackend"],
 }
 
 # Configurações do SimpleJWT (usado internamente pela sua CustomJWTAuthentication)
@@ -180,6 +194,12 @@ SIMPLE_JWT = {
     "BLACKLIST_AFTER_ROTATION": False,
     "UPDATE_LAST_LOGIN": False,
 }
+
+
+# Configurações de criptografia
+
+JWT_ENCRYPTION_KEY = os.getenv("JWT_ENCRYPTION_KEY")
+FERNET = Fernet(JWT_ENCRYPTION_KEY.encode())
 
 # Configurações do CORS
 CORS_ALLOW_ALL_ORIGINS = False
